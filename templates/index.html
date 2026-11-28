@@ -1,0 +1,225 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HerPipeline | DevOps Learning</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <h2>HerPipeline ✿</h2>
+            <p class="tagline">LEARN IT. BUILD IT. DEPLOY IT.</p>
+
+            <p class="nav-heading">YOUR WORKSPACE</p>
+
+            <nav>
+                <a href="#dashboard">⌂ Dashboard</a>
+                <a href="#linux">⌘ Linux Lab</a>
+                <a href="#cicd">⇄ CI/CD Playground</a>
+                <a href="#azure">☁ Azure Lab</a>
+                <a href="#quizzes">✧ Knowledge Quizzes</a>
+            </nav>
+
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <header class="top-bar">
+                <p>YOUR DEVOPS LEARNING SPACE</p>
+                <div class="avatar">HP</div>
+            </header>
+
+            <!-- WELCOME SECTION -->
+            <section class="welcome" id="dashboard">
+
+                <p class="eyebrow">WELCOME TO HERPIPELINE</p>
+
+                <h1>
+                    Big goals.
+                    <span>Small steps.</span>
+                </h1>
+
+                <p>
+                    Learn DevOps in a friendly space.
+                    Explore the tools, practise your skills
+                    and build your confidence one step at a time.
+                </p>
+
+            </section>
+
+            <!-- PROGRESS SECTION -->
+            <section class="progress-section">
+
+                <h2>Your learning journey</h2>
+
+                <div class="progress-card">
+
+                    <div class="progress-heading">
+                        <strong>Overall progress</strong>
+                        <span>0% complete</span>
+                    </div>
+
+                    <div class="progress-bar">
+                        <div class="progress-fill"></div>
+                    </div>
+
+                    <p>Every lesson brings you closer to your goals.</p>
+
+                </div>
+
+            </section>
+
+            <!-- LEARNING LABS -->
+            <section class="labs-section">
+
+                <h2>Explore your labs</h2>
+
+                <div class="lab-grid">
+
+                    <div class="lab-card linux">
+                        <div class="lab-icon">⌘</div>
+                        <h3>Linux Lab</h3>
+                        <p>Practise Linux commands and get comfortable with the terminal.</p>
+                        <a href="#linux">Explore the terminal →</a>
+                    </div>
+
+                    <div class="lab-card cicd">
+                        <div class="lab-icon">⇄</div>
+                        <h3>CI/CD Playground</h3>
+                        <p>Discover workflows, jobs, steps and automated pipelines.</p>
+                        <a href="#cicd">Build a pipeline →</a>
+                    </div>
+
+                    <div class="lab-card azure">
+                        <div class="lab-icon">☁</div>
+                        <h3>Azure Lab</h3>
+                        <p>Learn cloud basics and explore Azure resources.</p>
+                        <a href="#azure">Explore Azure →</a>
+                    </div>
+
+                    <div class="lab-card quizzes">
+                        <div class="lab-icon">✧</div>
+                        <h3>Knowledge Quizzes</h3>
+                        <p>Test what you've learned with friendly challenges.</p>
+                        <a href="#quizzes">Try a quiz →</a>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- CI/CD PIPELINE SECTION -->
+            <section class="pipeline-section" id="cicd">
+
+                <h2>Your CI/CD Playground</h2>
+
+                <div class="pipeline-card">
+
+                    <p>See how code moves through a typical delivery pipeline.</p>
+
+                    <div class="pipeline-stages">
+
+                        <div class="stage">
+                            <span>📦</span>
+                            <h3>Build</h3>
+                            <p>Package application</p>
+                        </div>
+
+                        <div class="stage">
+                            <span>🧪</span>
+                            <h3>Test</h3>
+                            <p>Check the code</p>
+                        </div>
+
+                        <div class="stage">
+                            <span>💻</span>
+                            <h3>Development</h3>
+                            <p>Deploy to dev</p>
+                        </div>
+
+                        <div class="stage">
+                            <span>🔍</span>
+                            <h3>Staging</h3>
+                            <p>Final checks</p>
+                        </div>
+
+                        <div class="stage">
+                            <span>🚀</span>
+                            <h3>Production</h3>
+                            <p>Release</p>
+                        </div>
+
+                    </div>
+
+                    <button id="run-pipeline">Run demo pipeline</button>
+
+                </div>
+
+            </section>
+
+            <!-- LINUX LAB SECTION -->
+            <section id="linux" class="linux-lab">
+
+                <div class="section-heading">
+                    <h2>🐧 Linux Lab</h2>
+                    <p>Learn Linux commands in your own safe practice terminal.</p>
+                </div>
+
+                <div class="terminal">
+
+                    <div class="terminal-header">
+                        <span class="terminal-dot red"></span>
+                        <span class="terminal-dot yellow"></span>
+                        <span class="terminal-dot green"></span>
+                        <span class="terminal-title">HerPipeline Terminal</span>
+                    </div>
+
+                    <div class="terminal-body">
+
+                        <p>Welcome to your Linux Lab! 💜</p>
+                        <p>Type <strong>help</strong> to see available commands.</p>
+
+                        <div id="terminal-output"></div>
+
+                        <div class="terminal-input-row">
+                            <span>learner@herpipeline:~$</span>
+
+                            <input
+                                type="text"
+                                id="terminal-input"
+                                placeholder="Type a command..."
+                                autocomplete="off"
+                            >
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- FOOTER -->
+            <footer>
+                Made for curious minds. Small steps. Big deployments. 💜
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+
+</body>
+</html>
+

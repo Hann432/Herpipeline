@@ -1,0 +1,509 @@
+
+/* =================================
+   HERPIPELINE - COLOUR PALETTE
+================================= */
+
+:root {
+    --bg: #f8f4fd;
+    --surface: #ffffff;
+    --ink: #23123a;
+    --muted: #6a5b80;
+    --violet: #6b3fd4;
+    --orchid: #c86dd7;
+    --mint: #2fbf8f;
+    --plum: #2b1545;
+    --line: #e3d9f2;
+}
+
+/* =================================
+   GENERAL STYLING
+================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: Arial, sans-serif;
+}
+
+h1, h2, h3, p {
+    margin-top: 0;
+}
+
+h2 {
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+
+p {
+    color: var(--muted);
+    line-height: 1.6;
+}
+
+/* =================================
+   DASHBOARD LAYOUT
+================================= */
+
+.dashboard {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* =================================
+   SIDEBAR
+================================= */
+
+.sidebar {
+    width: 245px;
+    background: var(--plum);
+    color: white;
+    padding: 30px 20px;
+    flex-shrink: 0;
+}
+
+.sidebar h2 {
+    font-size: 23px;
+    margin-bottom: 5px;
+}
+
+.tagline {
+    font-size: 10px;
+    color: #c9b8d9;
+    letter-spacing: 1px;
+    margin-bottom: 45px;
+}
+
+.nav-heading {
+    color: #a996bb;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    margin-bottom: 15px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.sidebar nav a {
+    color: #e5d9f0;
+    text-decoration: none;
+    padding: 13px 12px;
+    border-radius: 9px;
+    font-size: 13px;
+}
+
+.sidebar nav a:hover {
+    background: #49315e;
+    color: white;
+}
+
+/* =================================
+   MAIN CONTENT
+================================= */
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+    padding: 35px;
+    max-width: 1250px;
+    margin: 0 auto;
+}
+
+/* =================================
+   TOP BAR
+================================= */
+
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.top-bar p {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+}
+
+.avatar {
+    background: #e8d9f6;
+    color: #603d83;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+/* =================================
+   WELCOME SECTION
+================================= */
+
+.welcome {
+    background: linear-gradient(120deg, #eee4fa, #f7e9f4);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 35px;
+    margin-bottom: 30px;
+}
+
+.eyebrow {
+    color: #856c9d;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    font-weight: bold;
+}
+
+.welcome h1 {
+    font-size: 38px;
+    margin: 12px 0;
+}
+
+.welcome h1 span {
+    color: #8755ad;
+}
+
+.welcome p:last-child {
+    max-width: 500px;
+}
+
+/* =================================
+   PROGRESS SECTION
+================================= */
+
+.progress-section,
+.labs-section,
+.pipeline-section {
+    margin-bottom: 30px;
+}
+
+.progress-card {
+    background: white;
+    padding: 20px;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+}
+
+.progress-heading {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+}
+
+.progress-heading span {
+    color: var(--violet);
+}
+
+.progress-bar {
+    background: #eee8f3;
+    height: 9px;
+    border-radius: 20px;
+    margin: 15px 0;
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 0%;
+    height: 100%;
+    background: var(--orchid);
+    border-radius: 20px;
+}
+
+.progress-card p {
+    font-size: 12px;
+    margin-bottom: 0;
+}
+
+/* =================================
+   LEARNING LAB CARDS
+================================= */
+
+.lab-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.lab-card {
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 15px;
+    padding: 22px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.lab-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(43, 21, 69, 0.08);
+}
+
+.lab-icon {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.linux .lab-icon {
+    background: #eee6fa;
+}
+
+.cicd .lab-icon {
+    background: #e4f6ed;
+}
+
+.azure .lab-icon {
+    background: #e5effb;
+}
+
+.quizzes .lab-icon {
+    background: #fbeaf2;
+}
+
+.lab-card h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.lab-card p {
+    font-size: 13px;
+    min-height: 42px;
+}
+
+.lab-card a {
+    color: var(--violet);
+    font-size: 12px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* =================================
+   PIPELINE SECTION
+================================= */
+
+.pipeline-card {
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 15px;
+    padding: 22px;
+}
+
+.pipeline-card > p {
+    font-size: 13px;
+}
+
+.pipeline-stages {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.stage {
+    background: #f7f4fa;
+    border: 1px solid #eee7f3;
+    border-radius: 12px;
+    padding: 18px 10px;
+    text-align: center;
+}
+
+.stage span {
+    font-size: 24px;
+}
+
+.stage h3 {
+    font-size: 14px;
+    margin: 8px 0 4px;
+}
+
+.stage p {
+    font-size: 11px;
+    margin: 0;
+}
+
+button {
+    background: var(--violet);
+    color: white;
+    border: none;
+    border-radius: 9px;
+    padding: 12px 20px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+button:hover {
+    background: var(--plum);
+}
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+    text-align: center;
+    color: #9a8da5;
+    font-size: 12px;
+    padding: 25px 0;
+}
+
+/* =================================
+   MOBILE RESPONSIVENESS
+================================= */
+
+@media (max-width: 750px) {
+
+    .dashboard {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .sidebar nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .tagline {
+        margin-bottom: 20px;
+    }
+
+    .main-content {
+        padding: 20px;
+    }
+
+    .welcome h1 {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 450px) {
+
+    .lab-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .pipeline-stages {
+        gap: 5px;
+    }
+
+    .stage {
+        padding: 12px 5px;
+    }
+}
+
+/* Linux Lab */
+
+.linux-lab {
+    margin-top: 40px;
+}
+
+.section-heading {
+    margin-bottom: 20px;
+}
+
+.section-heading h2 {
+    color: var(--ink);
+    margin-bottom: 8px;
+}
+
+.section-heading p {
+    color: var(--muted);
+}
+
+.terminal {
+    background: #1e1230;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(43, 21, 69, 0.15);
+}
+
+.terminal-header {
+    background: #35204d;
+    padding: 15px 18px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.terminal-dot {
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+}
+
+.terminal-dot.red {
+    background: #ff6b6b;
+}
+
+.terminal-dot.yellow {
+    background: #ffd166;
+}
+
+.terminal-dot.green {
+    background: #2fbf8f;
+}
+
+.terminal-title {
+    color: #ffffff;
+    margin-left: 10px;
+    font-size: 13px;
+}
+
+.terminal-body {
+    padding: 24px;
+    color: #e8dcf7;
+    font-family: monospace;
+    min-height: 200px;
+}
+
+.terminal-body p {
+    margin-bottom: 12px;
+}
+
+.terminal-input-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.terminal-input-row span {
+    color: #65dfb4;
+    white-space: nowrap;
+}
+
+#terminal-input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    font-family: monospace;
+    font-size: 14px;
+    min-width: 0;
+}
+
+#terminal-input::placeholder {
+    color: #9b8aaa;
+}
+
+#terminal-output {
+    white-space: pre-wrap;
+    line-height: 1.7;
+    color: #b9f3d9;
+}
